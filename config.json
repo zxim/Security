@@ -1,0 +1,10 @@
+{
+  "monitoring_paths": [
+    "C:\\Users\\Alpha\\Desktop"
+  ],
+  "malicious_extension": ".ryk",
+  "action_on_detection": {
+    "terminate_process": true,
+    "show_alert": true
+  }
+}
